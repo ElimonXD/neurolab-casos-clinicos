@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Casos que revelan el cerebro</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="extras.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#inicio"><span class="brand-mark">N</span><span>NEURO<span class="brand-light">LAB</span></span></a><span class="edition">MODELOS ANATÓMICOS · 02 CASOS</span></header>
+  <main id="inicio">
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> NEUROCIENCIA · CASOS HISTÓRICOS</div>
+      <h1>Una lesión.<br><span>Una historia que cambió</span><br>lo que sabemos.</h1>
+      <p class="hero-copy">Dos casos reales para explorar cómo una lesión cerebral puede cambiar la conducta o la memoria. Las zonas marcadas son una representación educativa, no una imagen clínica.</p>
+      <div class="hero-meta"><span>01 <b>Phineas Gage</b></span><i></i><span>02 <b>Henry Molaison (H.M.)</b></span></div>
+    </section>
+
+    <section class="explorer" aria-label="Explorador de casos">
+      <div class="case-nav" role="tablist" aria-label="Seleccionar caso">
+        <button class="case-tab active" id="tab-gage" role="tab" aria-selected="true" aria-controls="case-panel" data-case="gage"><span class="tab-number">01</span><span><b>Phineas Gage</b><small>Traumatismo penetrante · 1848</small></span><span class="tab-arrow">↗</span></button>
+        <button class="case-tab" id="tab-hm" role="tab" aria-selected="false" aria-controls="case-panel" data-case="hm"><span class="tab-number">02</span><span><b>Henry Molaison (H.M.)</b><small>Resección temporal bilateral · 1953</small></span><span class="tab-arrow">↗</span></button>
+      </div>
+
+      <div class="case-panel" id="case-panel" role="tabpanel" aria-labelledby="tab-gage">
+        <div class="case-copy">
+          <div class="section-kicker" id="case-kicker">CASO 01 · TRAUMATISMO</div>
+          <h2 id="case-title">Phineas<br>Gage</h2>
+          <p class="case-intro" id="case-intro">El capataz ferroviario que sobrevivió a una barra de hierro que atravesó su cráneo. Su historia abrió preguntas sobre los lóbulos frontales y la conducta.</p>
+          <div class="facts"><div><span class="fact-label">QUÉ OCURRIÓ</span><p id="case-event"></p></div><div><span class="fact-label">EFECTOS REPORTADOS</span><p id="case-effects"></p></div><div><span class="fact-label">QUÉ ENSEÑA</span><p id="case-learning"></p></div></div>
+          <figure class="portrait" id="gage-portrait"><img src="assets/phineas-gage.jpg" alt="Daguerrotipo histórico de Phineas Gage sosteniendo la barra de hierro" width="299" height="407"><figcaption><span class="fact-label">ARCHIVO HISTÓRICO</span><strong>Phineas Gage</strong><span>Daguerrotipo del siglo XIX. Autor desconocido.</span><a href="https://commons.wikimedia.org/wiki/File:Phineas_Gage.jpg" target="_blank" rel="noreferrer">Ver fuente de la fotografía ↗</a></figcaption></figure>
+          <figure class="portrait" id="hm-portrait" hidden><img src="assets/henry-molaison.jpg" alt="Retrato de Henry Molaison antes de su cirugía" width="362" height="275"><figcaption><span class="fact-label">ARCHIVO HISTÓRICO</span><strong>Henry Molaison</strong><span>Retrato de 1953, antes de la cirugía. Derechos no libres.</span><a href="https://en.wikipedia.org/wiki/File:Henry_Gustav_1.jpg" target="_blank" rel="noreferrer">Fuente y derechos de la foto ↗</a></figcaption></figure>
+          <a class="source-link" id="case-source" href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0037454" target="_blank" rel="noreferrer">LEER ESTUDIO Y FUENTES <span>↗</span></a>
+          <a class="source-link extra-source" id="case-source-extra" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC497229/" target="_blank" rel="noreferrer">REPORTE ORIGINAL · 1957 <span>↗</span></a>
+        </div>
+        <div class="model-card">
+          <div class="model-head"><span><span class="live-dot"></span> MODELO 3D INTERACTIVO</span><span class="drag-hint">ARRASTRA PARA GIRAR</span></div>
+          <div class="brain-stage" id="brain-stage"><canvas id="brain-canvas" aria-label="Modelo tridimensional giratorio del cerebro con la lesión marcada"></canvas><div class="canvas-label" id="canvas-label">VISTA FRONTAL</div><div class="zoom-controls"><button type="button" id="zoom-out" aria-label="Alejar">−</button><button type="button" id="zoom-in" aria-label="Acercar">+</button></div><button type="button" class="reset-view" id="reset-view">REINICIAR VISTA</button></div>
+          <div class="view-presets" aria-label="Vistas del modelo"><button type="button" data-view="front" class="selected">FRONTAL</button><button type="button" data-view="side">LATERAL</button><button type="button" data-view="top">SUPERIOR</button><button type="button" data-view="medial">MEDIAL</button></div>
+          <div class="model-options" id="gage-options"><label><input id="show-rod" type="checkbox" checked> Barra de hierro</label><label><input id="show-skull" type="checkbox" checked> Cráneo guía</label></div>
+          <div class="legend"><span class="legend-item"><i class="legend-dot lesion"></i><span id="legend-lesion">Zona frontal aproximada</span></span><span class="legend-item" id="rod-legend"><i class="legend-dot track"></i> Paso interno estimado</span></div>
+          <div class="model-caption"><span id="model-caption">Gira con el mouse o el dedo · rueda para acercar</span><span class="scale-note">MODELO EDUCATIVO</span></div>
+        </div>
+      </div>
+      <section class="hm-atlas" id="hm-atlas" aria-label="Imágenes anatómicas de Henry Molaison" hidden>
+        <div class="atlas-heading"><div><span class="section-kicker">ARCHIVO ANATÓMICO · H.M.</span><h2>La memoria en el lóbulo temporal.</h2></div><p>Explora una comparación orientativa y las imágenes del estudio de su cerebro.</p></div>
+        <figure class="atlas-card comparison"><div class="atlas-card-head"><span>01 · COMPARACIÓN ESQUEMÁTICA</span><span>CORTE CORONAL</span></div><img src="assets/hipocampo-comparacion.svg" alt="Comparación esquemática de un corte coronal con hipocampos señalados y un corte con las regiones temporales mediales resecadas parcialmente en H.M."><figcaption>Esquema educativo de una sección anterior. La zona resecada se representa de forma aproximada. H.M. conservó tejido posterior del hipocampo.</figcaption></figure>
+        <div class="atlas-images">
+          <figure class="atlas-card"><div class="atlas-card-head"><span>02 · FOTOGRAFÍA ANATÓMICA</span></div><div class="specimen-image"><img src="assets/hm-cerebro-ventral.jpg" alt="Vista ventral del cerebro de H.M. con contornos blancos que señalan las lesiones temporales"></div><figcaption>Superficie inferior del cerebro de H.M. Los contornos señalan regiones descritas en el estudio. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3916843/figure/f1/" target="_blank" rel="noreferrer">Figura 1 ↗</a></figcaption></figure>
+          <figure class="atlas-card"><div class="atlas-card-head"><span>03 · CORTES ANATÓMICOS</span></div><div class="section-image"><img src="assets/hm-cortes-anatomicos.jpg" alt="Cortes anatómicos e histológicos del cerebro de H.M. y tejido de comparación"></div><figcaption>Cortes e histología del estudio de Annese y colaboradores. Las letras identifican los paneles del artículo. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3916843/figure/f2/" target="_blank" rel="noreferrer">Figura 2 ↗</a></figcaption></figure>
+        </div>
+        <p class="atlas-credit">Figuras 1 y 2 de Annese et al., <a href="https://doi.org/10.1038/ncomms4122" target="_blank" rel="noreferrer">Nature Communications, 2014 ↗</a>. Reproducidas sin cambios bajo <a href="https://creativecommons.org/licenses/by-nc-nd/3.0/" target="_blank" rel="noreferrer">CC BY-NC-ND 3.0 ↗</a>.</p>
+      </section>
+      <p class="disclaimer"><b>Nota:</b> Son casos históricos descritos en la literatura. El cerebro 3D es un modelo educativo giratorio y las áreas coloreadas son aproximaciones, no reconstrucciones de las neuroimágenes de estas personas. No sustituye una imagen clínica, diagnóstico ni valoración médica; los relatos históricos pueden contener incertidumbres.</p>
+    </section>
+
+    <section class="method">
+      <div><span class="section-kicker">CÓMO SE CONSTRUYÓ</span><h2>Del relato clínico<br>a un modelo visual.</h2></div>
+      <div class="method-copy"><p>La IA ayudó a organizar la información publicada, resumirla y traducir las regiones descritas a una malla 3D interactiva. La interpretación se contrastó con las fuentes enlazadas.</p><div class="method-steps"><span><b>01</b> Revisar fuentes</span><span><b>02</b> Ubicar estructuras</span><span><b>03</b> Marcar la lesión</span></div></div>
+    </section>
+    <footer><span>NEUROLAB <span class="brand-light">· PROYECTO EDUCATIVO</span></span><span>Fuentes clínicas e históricas vinculadas en cada caso</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
