@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 302" role="img" aria-labelledby="title desc">
+  <title id="title">Comparación esquemática de regiones temporales mediales</title>
+  <desc id="desc">Dos cortes coronales ilustrativos. A la izquierda se señalan los hipocampos. A la derecha se indican las regiones anteriores resecadas parcialmente en H.M.</desc>
+  <defs>
+    <linearGradient id="cortex" x2="0.2" y2="1"><stop stop-color="#d3a984"/><stop offset="1" stop-color="#b88a69"/></linearGradient>
+    <linearGradient id="white" x2="0.2" y2="1"><stop stop-color="#f4dfc4"/><stop offset="1" stop-color="#dfbd99"/></linearGradient>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="6" height="6" fill="#b75c52"/><path d="M0 0V6" stroke="#e8a095" stroke-width="2"/></pattern>
+    <g id="half">
+      <path d="M159 36 C148 25 132 25 120 30 C104 24 91 31 83 38 C68 38 56 46 49 57 C34 63 30 77 26 89 C17 101 18 119 23 130 C17 145 24 160 34 169 C36 185 47 196 62 199 C72 214 91 218 108 213 C121 218 139 210 146 198 L159 183 Z" fill="url(#cortex)" stroke="#a77d60" stroke-width="1.5"/>
+      <path d="M155 47 C142 38 128 39 116 44 C103 38 91 45 84 53 C70 51 60 60 54 70 C42 74 37 84 36 96 C29 108 33 121 37 130 C32 143 39 153 47 161 C49 174 58 183 70 186 C79 200 94 203 107 198 C121 202 135 195 141 183 L155 170 Z" fill="url(#white)"/>
+      <g fill="none" stroke="#a77d60" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M119 31 Q112 48 121 61 M84 39 Q87 53 98 60 L99 73 M50 57 Q62 60 69 74 L81 82 M27 88 Q41 84 53 97 L65 106 M23 130 Q37 121 48 128 L58 139 M35 169 Q48 156 59 161 L70 171 M63 199 Q74 185 85 185 L94 176 M108 213 Q112 198 123 190"/>
+      </g>
+      <path d="M157 73 Q145 66 131 73 Q122 78 116 89 Q130 84 141 88 L155 97 Z" fill="#f8e9d4" stroke="#bb9675" stroke-width="1.2"/>
+      <path d="M153 105 Q141 103 132 111 Q124 119 128 131 Q137 137 151 131 Z" fill="#caa984" opacity=".8"/>
+      <path d="M139 145 Q148 136 157 139 L158 169 Q146 172 138 164 Z" fill="#d0af8b"/>
+    </g>
+    <g id="brain">
+      <use href="#half"/><use href="#half" transform="translate(320 0) scale(-1 1)"/>
+      <path d="M151 180 Q160 174 169 180 L171 207 Q168 219 160 225 Q152 219 149 207 Z" fill="#e0c4a2" stroke="#ba9877" stroke-width="1.3"/>
+      <path d="M160 36V72 M160 100V135" stroke="#9e765c" stroke-width="2" fill="none"/>
+    </g>
+    <path id="hip" d="M87 173 Q97 161 112 164 Q127 165 133 177 Q128 188 117 190 Q104 191 98 183 Q112 186 119 179 Q109 171 98 176 Z"/>
+  </defs>
+  <rect width="760" height="302" fill="#fbfaf8" rx="12"/>
+  <path d="M380 22V280" stroke="#e4ded6"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#23324a">
+    <text x="190" y="24" font-size="15" font-weight="700">Anatomía de referencia</text>
+    <text x="570" y="24" font-size="15" font-weight="700">H.M. después de la cirugía</text>
+  </g>
+  <g transform="translate(30 28)"><use href="#brain"/><g fill="#198b96" stroke="#116d78" stroke-width="1.5"><use href="#hip"/><use href="#hip" transform="translate(320 0) scale(-1 1)"/></g></g>
+  <g transform="translate(410 28)"><use href="#brain"/><g fill="url(#hatch)" stroke="#91483f" stroke-width="1.5" stroke-dasharray="4 2"><use href="#hip"/><use href="#hip" transform="translate(320 0) scale(-1 1)"/></g></g>
+  <g fill="none" stroke-width="1.5"><path d="M141 211 L114 266" stroke="#198b96"/><path d="M521 211 L492 266" stroke="#a14c43"/></g>
+  <g font-family="Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">
+    <text x="190" y="285" fill="#147882">Hipocampos señalados</text>
+    <text x="570" y="285" fill="#97483f">Resección anterior aproximada</text>
+  </g>
+</svg>
